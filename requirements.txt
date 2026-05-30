@@ -1,0 +1,15 @@
+# Privacy-First Indic SLM - Dependencies
+# Core inference engine
+llama-cpp-python>=0.2.90
+
+# Demo UI
+gradio>=4.0.0
+
+# Model download (one-time setup only)
+huggingface-hub>=0.20.0
+
+# System monitoring
+psutil>=5.9.0
+
+# Testing
+pytest>=7.0.0
