@@ -16,7 +16,7 @@ An on-device Small Language Model (SLM) that summarizes personal chat conversati
 | Feature | Description |
 |---|---|
 | 🔒 **Privacy-First** | All processing happens on-device. Network is blocked during inference. Zero data leaves your device. |
-| 🌐 **11 Indian Languages** | Hindi, Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada, Malayalam, Punjabi, Odia, Urdu + English |
+| 🌐 **6 Indian Languages** | English, Hindi, Bengali, Tamil, Telugu,  Urdu + English |
 | 🔢 **4-bit Quantized** | Q4_K_M quantization via GGUF — optimal quality/size balance |
 | 💾 **< 2GB RAM** | Runs within 2GB RAM budget, suitable for mobile devices |
 | 📱 **Mobile-Ready** | Deployable on Android via llama.cpp (JNI bridge) |
@@ -115,13 +115,6 @@ python demo/cli_demo.py --sample ta
 | **Bengali** | বাংলা | `bn` | 🟢 Primary | "সারাংশ দিন..." |
 | **Tamil** | தமிழ் | `ta` | 🟢 Primary | "சுருக்கத்தை கொடுங்கள்..." |
 | **Telugu** | తెలుగు | `te` | 🟢 Primary | "సారాంశం ఇవ్వండి..." |
-| **Marathi** | मराठी | `mr` | 🟢 Primary | "सारांश द्या..." |
-| **Gujarati** | ગુજરાતી | `gu` | 🟡 Supported | "સારાંશ આપો..." |
-| **Kannada** | ಕನ್ನಡ | `kn` | 🟡 Supported | "ಸಾರಾಂಶವನ್ನು ನೀಡಿ..." |
-| **Malayalam** | മലയാളം | `ml` | 🟡 Supported | "സംഗ്രഹം നൽകുക..." |
-| **Punjabi** | ਪੰਜਾਬੀ | `pa` | 🟠 Basic | "ਸੰਖੇਪ ਸਾਰ ਦਿਓ..." |
-| **Odia** | ଓଡ଼ିଆ | `or` | 🟠 Basic | "ସାରାଂଶ ଦିଅନ୍ତୁ..." |
-| **Urdu** | اردو | `ur` | 🟡 Supported | "خلاصہ دیں..." |
 | **English** | Latin | `en` | 🟢 Primary | "Summarize..." |
 
 ---
