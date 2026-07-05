@@ -264,13 +264,6 @@ def build_interface():
                                 "Bengali (বাংলা)",
                                 "Tamil (தமிழ்)",
                                 "Telugu (తెలుగు)",
-                                "Marathi (मराठी)",
-                                "Gujarati (ગુજરાતી)",
-                                "Kannada (ಕನ್ನಡ)",
-                                "Malayalam (മലയാളം)",
-                                "Punjabi (ਪੰਜਾਬੀ)",
-                                "Odia (ଓଡ଼ିଆ)",
-                                "Urdu (اردو)",
                                 "English",
                             ],
                             value="Auto-Detect",
@@ -376,7 +369,7 @@ def build_interface():
                 | Feature | Details |
                 |---|---|
                 | **🔒 Privacy** | All processing happens on-device. Network is blocked during inference. |
-                | **🌐 Languages** | Hindi, Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada, Malayalam, Punjabi, Odia, Urdu, English |
+                | **🌐 Languages** | English, Hinglish, Hindi, Bengali, Tamil, Telugu |
                 | **🔢 Quantization** | 4-bit (Q4_K_M) for optimal size/quality balance |
                 | **💾 RAM** | Fits within 2 GB of RAM |
                 | **📱 Mobile-Ready** | Deployable on Android via llama.cpp |
