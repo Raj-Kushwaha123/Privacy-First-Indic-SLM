@@ -1,5 +1,5 @@
 """
-Gradio Web UI Demo for Privacy-First Indic SLM
+Gradio Web UI for Privacy-First Indic SLM
 
 A beautiful, interactive web interface for demonstrating
 on-device multilingual chat summarization.

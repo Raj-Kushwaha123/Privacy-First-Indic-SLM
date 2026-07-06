@@ -2,7 +2,7 @@
 Model Configuration for Privacy-First Indic SLM
 
 Defines model parameters, supported languages, and prompt templates
-for on-device multilingual chat summarization.
+for on-device multilingual chat summarization with Gemma-2-2B-It.
 """
 
 import os
